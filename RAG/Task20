@@ -1,0 +1,20 @@
+                    User
+                      │
+              "What is Laptop A?"
+                      │
+                      ▼
+             Generate Embedding
+                      │
+                      ▼
+              pgvector Database
+                      │
+           Similar Product Chunks
+                      │
+                      ▼
+               Prompt Builder
+                      │
+                      ▼
+                  GPT-4 / LLM
+                      │
+                      ▼
+          "Laptop A has 16GB RAM..."

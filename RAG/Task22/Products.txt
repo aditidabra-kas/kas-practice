@@ -1,0 +1,17 @@
+Laptop A
+
+16GB RAM
+512GB SSD
+Price $999
+
+Phone B
+
+6.5 inch OLED
+128GB Storage
+Price $699
+
+Headphones C
+
+Noise Cancelling
+
+Price $199
